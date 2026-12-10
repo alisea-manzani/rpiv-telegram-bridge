@@ -1,4 +1,4 @@
-# rpiv-workflow-telegram-bridge
+# rpiv-telegram-bridge
 
 Pi extensions that bring [rpiv-workflow](https://www.npmjs.com/package/@juicesharp/rpiv-workflow) runs to Telegram: watch every workflow run live, control runs from a chat thread, and answer structured `ask_user_question` prompts from your phone.
 
