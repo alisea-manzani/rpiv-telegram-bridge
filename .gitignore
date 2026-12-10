@@ -1,0 +1,35 @@
+# Dependencies / build output
+node_modules/
+dist/
+build/
+coverage/
+*.tgz
+
+# Logs & env
+*.log
+.env
+.env.*
+
+# Test output
+coverage/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
+
+# Rpiv workflow artefacts
+.rpiv/
+!.rpiv/workflows/config.ts
+
+# Extension system
+.specify/extensions/.cache/
+.specify/extensions/.backup/
+.specify/extensions/*/local-config.yml
+
+# Bridge runtime state (reconciliation file lives in the agent dir, but
+# guard against local scratch runs)
+.rpiv/telegram-bridge/bindings.json

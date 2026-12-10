@@ -1,0 +1,19 @@
+{
+  "name": "rpiv-telegram-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Monorepo for the Telegram bridge extensions: rpiv-workflow run observability/control and ask-user-question prompting. Workspace root — the publishable packages live under packages/.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "npm test --workspaces --if-present",
+    "test:watch": "npm run test:watch --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  }
+}

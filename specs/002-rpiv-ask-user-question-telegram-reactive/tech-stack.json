@@ -1,0 +1,24 @@
+{
+  "stack": "typescript",
+  "source": "inferred",
+  "candidates": [
+    {
+      "stack": "typescript",
+      "evidence": "tsconfig.json present; package.json declares typescript"
+    },
+    {
+      "stack": "node",
+      "evidence": "package.json present (Node project)"
+    },
+    {
+      "stack": "vitest",
+      "evidence": "package.json declares vitest"
+    },
+    {
+      "stack": "package-manager:package-lock",
+      "evidence": "package-lock.json present"
+    }
+  ],
+  "confidence": "high",
+  "askedAt": null
+}

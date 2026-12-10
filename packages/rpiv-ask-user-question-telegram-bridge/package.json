@@ -1,0 +1,38 @@
+{
+	"name": "rpiv-ask-user-question-telegram-bridge",
+	"version": "0.1.0",
+	"description": "Pi extension bridging ask_user_question structured questions to Telegram via documented public APIs only (Constitution III: no patching, no overrides).",
+	"type": "module",
+	"license": "MIT",
+	"engines": {
+		"node": ">=22"
+	},
+	"pi": {
+		"extensions": [
+			"./src/index.ts"
+		]
+	},
+	"scripts": {
+		"test": "vitest run",
+		"test:watch": "vitest",
+		"typecheck": "tsc --noEmit --pretty false 2>&1 | node ../../scripts/typecheck-filter.mjs"
+	},
+	"dependencies": {
+		"@carlitose86/pi-telegram-reactive": "^0.1.9",
+		"@juicesharp/rpiv-ask-user-question": "^2.16.0"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*",
+		"@juicesharp/rpiv-workflow": "^2.16.0"
+	},
+	"peerDependenciesMeta": {
+		"@juicesharp/rpiv-workflow": {
+			"optional": true
+		}
+	},
+	"devDependencies": {
+		"@types/node": "^22.10.0",
+		"typescript": "^5.7.0",
+		"vitest": "^3.0.0"
+	}
+}

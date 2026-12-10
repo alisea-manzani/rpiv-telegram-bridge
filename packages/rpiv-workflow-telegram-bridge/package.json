@@ -1,0 +1,36 @@
+{
+  "name": "rpiv-workflow-telegram-bridge",
+  "version": "0.1.0",
+  "description": "Pi extension bridging rpiv workflow runs to Telegram via documented public APIs only — no patching, no overrides.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "pi": {
+    "ambientObserver": true,
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit --pretty false 2>&1 | node ../../scripts/typecheck-filter.mjs"
+  },
+  "dependencies": {
+    "@carlitose86/pi-telegram-reactive": "^0.1.9",
+    "@juicesharp/rpiv-workflow": "^2.16.0"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
